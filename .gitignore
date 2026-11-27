@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+data/
+*.xlsm
+*.xlsx
+*.pdf
+build/
+dist/
+*.exe
+*.zip
+*.log
+.env
+uploads/
+exports/
+ai_settings.json
+ai_logs/
+.venv*/
